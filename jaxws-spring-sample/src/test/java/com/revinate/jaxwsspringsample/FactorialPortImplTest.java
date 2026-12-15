@@ -23,6 +23,12 @@ import org.junit.jupiter.api.Test;
 public class FactorialPortImplTest {
 
     /**
+     * Instantiates a new factorial port impl test.
+     */
+    public FactorialPortImplTest() {
+    }
+
+    /**
      * Factorial delegates to number service for valid input.
      *
      * @throws Exception

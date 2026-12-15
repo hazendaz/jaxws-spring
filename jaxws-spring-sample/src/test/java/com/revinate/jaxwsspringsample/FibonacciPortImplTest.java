@@ -23,6 +23,12 @@ import org.junit.jupiter.api.Test;
 public class FibonacciPortImplTest {
 
     /**
+     * Instantiates a new fibonacci port impl test.
+     */
+    public FibonacciPortImplTest() {
+    }
+
+    /**
      * Fibonacci delegates to number service for valid index.
      *
      * @throws Exception

@@ -37,6 +37,12 @@ import org.springframework.web.context.support.GenericWebApplicationContext;
 public class WSSpringServletTest {
 
     /**
+     * Instantiates a new ws spring servlet test.
+     */
+    public WSSpringServletTest() {
+    }
+
+    /**
      * Sets the application context injects only web application context.
      *
      * @throws Exception

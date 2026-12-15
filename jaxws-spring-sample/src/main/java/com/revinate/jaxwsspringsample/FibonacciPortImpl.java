@@ -26,6 +26,12 @@ public class FibonacciPortImpl implements FibonacciPort {
     @Autowired
     private NumberService numberService;
 
+    /**
+     * Instantiates a new fibonacci port impl.
+     */
+    public FibonacciPortImpl() {
+    }
+
     @Override
     public int fibonacci(int index) throws FibonacciFault {
         if (index < 0) {

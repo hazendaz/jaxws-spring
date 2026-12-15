@@ -28,6 +28,12 @@ public class SpringBinding implements BeanNameAware {
     /** The endpoint. */
     private WSEndpoint<?> endpoint;
 
+    /**
+     * Instantiates a new spring binding.
+     */
+    public SpringBinding() {
+    }
+
     @Override
     public void setBeanName(String name) {
         this.beanName = name;

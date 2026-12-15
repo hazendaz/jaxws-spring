@@ -55,6 +55,12 @@ public class Application {
     private FactorialPort factorialPort;
 
     /**
+     * Instantiates a new application.
+     */
+    public Application() {
+    }
+
+    /**
      * The main method.
      *
      * @param args

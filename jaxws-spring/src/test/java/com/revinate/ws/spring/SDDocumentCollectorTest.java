@@ -33,6 +33,12 @@ public class SDDocumentCollectorTest {
     Path tempDir;
 
     /**
+     * Instantiates a new sd document collector test.
+     */
+    public SDDocumentCollectorTest() {
+    }
+
+    /**
      * Collect docs returns wsdl and xsd from directory.
      *
      * @throws Exception

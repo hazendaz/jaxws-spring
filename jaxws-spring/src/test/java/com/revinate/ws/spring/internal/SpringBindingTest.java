@@ -29,6 +29,12 @@ import org.junit.jupiter.api.Test;
 public class SpringBindingTest {
 
     /**
+     * Instantiates a new spring binding test.
+     */
+    public SpringBindingTest() {
+    }
+
+    /**
      * Setters store configured values.
      *
      * @throws Exception
@@ -123,6 +129,12 @@ public class SpringBindingTest {
      */
     @WebService
     public static class TestWebService {
+
+        /**
+         * Instantiates a new test web service.
+         */
+        public TestWebService() {
+        }
 
         /**
          * Ping.

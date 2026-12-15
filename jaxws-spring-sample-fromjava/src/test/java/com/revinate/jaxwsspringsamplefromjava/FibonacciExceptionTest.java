@@ -17,6 +17,12 @@ import org.junit.jupiter.api.Test;
 public class FibonacciExceptionTest {
 
     /**
+     * Instantiates a new fibonacci exception test.
+     */
+    public FibonacciExceptionTest() {
+    }
+
+    /**
      * Constructor sets message and detail.
      */
     @Test

@@ -49,6 +49,12 @@ public class SpringServiceTest {
     Path tempDir;
 
     /**
+     * Instantiates a new spring service test.
+     */
+    public SpringServiceTest() {
+    }
+
+    /**
      * Sets the assembler rejects unsupported type.
      */
     @Test
@@ -223,6 +229,12 @@ public class SpringServiceTest {
     public static class EchoWebService {
 
         /**
+         * Instantiates a new echo web service.
+         */
+        public EchoWebService() {
+        }
+
+        /**
          * Echo.
          *
          * @param value
@@ -240,6 +252,12 @@ public class SpringServiceTest {
      * The Class NoOpHandler.
      */
     private static final class NoOpHandler implements SOAPHandler<SOAPMessageContext> {
+        /**
+         * Instantiates a new no op handler.
+         */
+        private NoOpHandler() {
+        }
+
         @Override
         public boolean handleMessage(SOAPMessageContext context) {
             return true;

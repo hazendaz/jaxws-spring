@@ -24,6 +24,12 @@ public class FibonacciPortImpl {
     private NumberService numberService;
 
     /**
+     * Instantiates a new fibonacci port impl.
+     */
+    public FibonacciPortImpl() {
+    }
+
+    /**
      * Fibonacci.
      *
      * @param index

@@ -331,6 +331,12 @@ public class SpringService implements FactoryBean<WSEndpoint>, ServletContextAwa
      */
     private WSEndpoint<?> endpoint;
 
+    /**
+     * Instantiates a new spring service.
+     */
+    public SpringService() {
+    }
+
     @Override
     public WSEndpoint<?> getObject() throws Exception {
         if (endpoint == null) {
@@ -553,6 +559,7 @@ public class SpringService implements FactoryBean<WSEndpoint>, ServletContextAwa
 
         /** The module. */
         private final com.sun.xml.ws.api.server.Module module = new com.sun.xml.ws.api.server.Module() {
+            /** The endpoints. */
             private final List<BoundEndpoint> endpoints = new ArrayList<>();
 
             @Override
@@ -560,5 +567,11 @@ public class SpringService implements FactoryBean<WSEndpoint>, ServletContextAwa
                 return endpoints;
             }
         };
+
+        /**
+         * Instantiates a new container wrapper.
+         */
+        private ContainerWrapper() {
+        }
     }
 }

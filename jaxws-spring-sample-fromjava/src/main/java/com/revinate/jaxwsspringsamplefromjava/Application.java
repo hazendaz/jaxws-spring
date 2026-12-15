@@ -32,6 +32,12 @@ public class Application {
     private FibonacciPortImpl fibonacciPortImpl;
 
     /**
+     * Instantiates a new application.
+     */
+    public Application() {
+    }
+
+    /**
      * The main method.
      *
      * @param args
