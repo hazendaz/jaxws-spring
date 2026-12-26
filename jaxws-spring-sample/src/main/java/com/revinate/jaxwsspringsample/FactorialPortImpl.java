@@ -26,6 +26,12 @@ public class FactorialPortImpl implements FactorialPort {
     @Autowired
     private NumberService numberService;
 
+    /**
+     * Instantiates a new factorial port impl.
+     */
+    public FactorialPortImpl() {
+    }
+
     @Override
     public int factorial(int number) throws FactorialFault {
         if (number < 0) {

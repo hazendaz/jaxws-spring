@@ -17,6 +17,12 @@ import org.junit.jupiter.api.Test;
 public class NumberServiceTest {
 
     /**
+     * Instantiates a new number service test.
+     */
+    public NumberServiceTest() {
+    }
+
+    /**
      * Fibonacci computes expected values.
      */
     @Test

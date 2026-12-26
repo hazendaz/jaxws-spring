@@ -34,6 +34,12 @@ import org.junit.jupiter.api.Test;
 public class SpringServiceContainerWrapperTest {
 
     /**
+     * Instantiates a new spring service container wrapper test.
+     */
+    public SpringServiceContainerWrapperTest() {
+    }
+
+    /**
      * Gets the SPI returns configured tubeline assembler factory.
      *
      * @throws Exception

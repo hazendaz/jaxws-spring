@@ -30,6 +30,12 @@ import java.util.jar.JarInputStream;
 public class SDDocumentCollector {
 
     /**
+     * Instantiates a new sd document collector.
+     */
+    public SDDocumentCollector() {
+    }
+
+    /**
      * Collect docs.
      *
      * @param dirPath

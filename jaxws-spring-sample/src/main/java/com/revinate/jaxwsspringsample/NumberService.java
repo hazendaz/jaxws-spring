@@ -16,6 +16,12 @@ import org.springframework.stereotype.Service;
 public class NumberService {
 
     /**
+     * Instantiates a new number service.
+     */
+    public NumberService() {
+    }
+
+    /**
      * Fibonacci.
      *
      * @param index

@@ -30,6 +30,12 @@ import org.springframework.boot.web.servlet.ServletRegistrationBean;
 public class ApplicationTest {
 
     /**
+     * Instantiates a new application test.
+     */
+    public ApplicationTest() {
+    }
+
+    /**
      * Jaxws servlet beans are configured.
      */
     @Test
@@ -154,6 +160,12 @@ public class ApplicationTest {
     private static final class TestableApplication extends Application {
 
         /**
+         * Instantiates a new testable application.
+         */
+        private TestableApplication() {
+        }
+
+        /**
          * Fibonacci service.
          *
          * @return the spring service
@@ -178,6 +190,12 @@ public class ApplicationTest {
      * The Class StubSpringService.
      */
     private static final class StubSpringService extends SpringService {
+        /**
+         * Instantiates a new stub spring service.
+         */
+        private StubSpringService() {
+        }
+
         @Override
         public WSEndpoint<?> getObject() {
             return null;

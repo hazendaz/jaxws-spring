@@ -31,6 +31,12 @@ import org.junit.jupiter.api.Test;
 public class GeneratedSampleClassesTest {
 
     /**
+     * Instantiates a new generated sample classes test.
+     */
+    public GeneratedSampleClassesTest() {
+    }
+
+    /**
      * Datatype accessors and factory methods work.
      */
     @Test
