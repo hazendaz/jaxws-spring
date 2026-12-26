@@ -24,14 +24,23 @@
 <a class="jxr_linenumber" name="L16" href="#L16">16</a>  <em class="jxr_javadoccomment"> */</em>
 <a class="jxr_linenumber" name="L17" href="#L17">17</a>  <strong class="jxr_keyword">public</strong> <strong class="jxr_keyword">class</strong> <a name="FibonacciExceptionTest" href="../../../com/revinate/jaxwsspringsamplefromjava/FibonacciExceptionTest.html#FibonacciExceptionTest">FibonacciExceptionTest</a> {
 <a class="jxr_linenumber" name="L18" href="#L18">18</a>  
-<a class="jxr_linenumber" name="L19" href="#L19">19</a>      @Test
-<a class="jxr_linenumber" name="L20" href="#L20">20</a>      <strong class="jxr_keyword">void</strong> constructorSetsMessageAndDetail() {
-<a class="jxr_linenumber" name="L21" href="#L21">21</a>          FibonacciException exception = <strong class="jxr_keyword">new</strong> FibonacciException(<span class="jxr_string">"message"</span>, <span class="jxr_string">"detail"</span>);
-<a class="jxr_linenumber" name="L22" href="#L22">22</a>  
-<a class="jxr_linenumber" name="L23" href="#L23">23</a>          assertEquals(<span class="jxr_string">"message"</span>, exception.getMessage());
-<a class="jxr_linenumber" name="L24" href="#L24">24</a>          assertEquals(<span class="jxr_string">"detail"</span>, exception.getDetail());
-<a class="jxr_linenumber" name="L25" href="#L25">25</a>      }
-<a class="jxr_linenumber" name="L26" href="#L26">26</a>  }
+<a class="jxr_linenumber" name="L19" href="#L19">19</a>      <em class="jxr_javadoccomment">/**</em>
+<a class="jxr_linenumber" name="L20" href="#L20">20</a>  <em class="jxr_javadoccomment">     * Instantiates a new fibonacci exception test.</em>
+<a class="jxr_linenumber" name="L21" href="#L21">21</a>  <em class="jxr_javadoccomment">     */</em>
+<a class="jxr_linenumber" name="L22" href="#L22">22</a>      <strong class="jxr_keyword">public</strong> <a name="FibonacciExceptionTest" href="../../../com/revinate/jaxwsspringsamplefromjava/FibonacciExceptionTest.html#FibonacciExceptionTest">FibonacciExceptionTest</a>() {
+<a class="jxr_linenumber" name="L23" href="#L23">23</a>      }
+<a class="jxr_linenumber" name="L24" href="#L24">24</a>  
+<a class="jxr_linenumber" name="L25" href="#L25">25</a>      <em class="jxr_javadoccomment">/**</em>
+<a class="jxr_linenumber" name="L26" href="#L26">26</a>  <em class="jxr_javadoccomment">     * Constructor sets message and detail.</em>
+<a class="jxr_linenumber" name="L27" href="#L27">27</a>  <em class="jxr_javadoccomment">     */</em>
+<a class="jxr_linenumber" name="L28" href="#L28">28</a>      @Test
+<a class="jxr_linenumber" name="L29" href="#L29">29</a>      <strong class="jxr_keyword">void</strong> constructorSetsMessageAndDetail() {
+<a class="jxr_linenumber" name="L30" href="#L30">30</a>          FibonacciException exception = <strong class="jxr_keyword">new</strong> FibonacciException(<span class="jxr_string">"message"</span>, <span class="jxr_string">"detail"</span>);
+<a class="jxr_linenumber" name="L31" href="#L31">31</a>  
+<a class="jxr_linenumber" name="L32" href="#L32">32</a>          assertEquals(<span class="jxr_string">"message"</span>, exception.getMessage());
+<a class="jxr_linenumber" name="L33" href="#L33">33</a>          assertEquals(<span class="jxr_string">"detail"</span>, exception.getDetail());
+<a class="jxr_linenumber" name="L34" href="#L34">34</a>      }
+<a class="jxr_linenumber" name="L35" href="#L35">35</a>  }
 </pre>
 <hr/>
 <div id="footer">© 2011–2026 <a href="https://github.com/hazendaz/">hazendaz</a></div>

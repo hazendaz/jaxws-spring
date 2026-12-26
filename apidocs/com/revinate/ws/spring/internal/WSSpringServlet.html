@@ -57,6 +57,14 @@ loadScripts(document, 'script');</script>
 <li><a href="#field-summary" tabindex="0">Field Summary</a></li>
 <li><a href="#constructor-summary" tabindex="0">Constructor Summary</a></li>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
+<li><a href="#field-detail" tabindex="0">Field Details</a>
+<ol class="toc-list">
+<li><a href="#serialVersionUID" tabindex="0">serialVersionUID</a></li>
+<li><a href="#delegate" tabindex="0">delegate</a></li>
+<li><a href="#webApplicationContext" tabindex="0">webApplicationContext</a></li>
+<li><a href="#webApplicationContextInjected" tabindex="0">webApplicationContextInjected</a></li>
+</ol>
+</li>
 <li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
 <ol class="toc-list">
 <li><a href="#%3Cinit%3E()" tabindex="0">WSSpringServlet()</a></li>
@@ -121,6 +129,32 @@ internally (e.g. Servlet 3.0+ environments, and in embedded servlet containers.)
 <li>
 <section class="field-summary" id="field-summary">
 <h2>Field Summary</h2>
+<div class="caption"><span>Fields</span></div>
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Field</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color"><code>private com.sun.xml.ws.transport.http.servlet.WSServletDelegate</code></div>
+<div class="col-second even-row-color"><code><a href="#delegate" class="member-name-link">delegate</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The delegate.</div>
+</div>
+<div class="col-first odd-row-color"><code>private static final long</code></div>
+<div class="col-second odd-row-color"><code><a href="#serialVersionUID" class="member-name-link">serialVersionUID</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The Constant serialVersionUID.</div>
+</div>
+<div class="col-first even-row-color"><code>private org.springframework.web.context.WebApplicationContext</code></div>
+<div class="col-second even-row-color"><code><a href="#webApplicationContext" class="member-name-link">webApplicationContext</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The web application context.</div>
+</div>
+<div class="col-first odd-row-color"><code>private boolean</code></div>
+<div class="col-second odd-row-color"><code><a href="#webApplicationContextInjected" class="member-name-link">webApplicationContextInjected</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The web application context injected.</div>
+</div>
+</div>
 <div class="inherited-list">
 <h3 id="fields-inherited-from-class-jakarta.servlet.http.HttpServlet">Fields inherited from class&nbsp;jakarta.servlet.http.HttpServlet</h3>
 <code>LEGACY_DO_HEAD</code></div>
@@ -135,9 +169,13 @@ internally (e.g. Servlet 3.0+ environments, and in embedded servlet containers.)
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">WSSpringServlet</a>()</code></div>
-<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-last even-row-color">
+<div class="block">Instantiates a new WS spring servlet.</div>
+</div>
 <div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(org.springframework.web.context.WebApplicationContext)" class="member-name-link">WSSpringServlet</a><wbr>(org.springframework.web.context.WebApplicationContext&nbsp;webApplicationContext)</code></div>
-<div class="col-last odd-row-color">&nbsp;</div>
+<div class="col-last odd-row-color">
+<div class="block">Instantiates a new WS spring servlet.</div>
+</div>
 </div>
 </section>
 </li>
@@ -183,7 +221,9 @@ delegate.</div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected org.springframework.web.context.WebApplicationContext</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#initWebApplicationContext()" class="member-name-link">initWebApplicationContext</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Inits the web application context.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setApplicationContext(org.springframework.context.ApplicationContext)" class="member-name-link">setApplicationContext</a><wbr>(org.springframework.context.ApplicationContext&nbsp;applicationContext)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
@@ -205,6 +245,58 @@ delegate.</div>
 </section>
 <section class="details">
 <ul class="details-list">
+<!-- ============ FIELD DETAIL =========== -->
+<li>
+<section class="field-details" id="field-detail">
+<h2>Field Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="serialVersionUID">
+<h3>serialVersionUID</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type">long</span>&nbsp;<span class="element-name">serialVersionUID</span></div>
+<div class="block">The Constant serialVersionUID.</div>
+<dl class="notes">
+<dt>See Also:</dt>
+<dd>
+<ul class="tag-list">
+<li><a href="../../../../../constant-values.html#com.revinate.ws.spring.internal.WSSpringServlet.serialVersionUID">Constant Field Values</a></li>
+</ul>
+</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="delegate">
+<h3>delegate</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.transport.http.servlet.WSServletDelegate</span>&nbsp;<span class="element-name">delegate</span></div>
+<div class="block">The delegate.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="webApplicationContext">
+<h3>webApplicationContext</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">org.springframework.web.context.WebApplicationContext</span>&nbsp;<span class="element-name">webApplicationContext</span></div>
+<div class="block">The web application context.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="webApplicationContextInjected">
+<h3>webApplicationContextInjected</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">webApplicationContextInjected</span></div>
+<div class="block">The web application context injected.</div>
+</div>
+</section>
+</li>
+</ul>
+</section>
+</li>
 <!-- ========= CONSTRUCTOR DETAIL ======== -->
 <li>
 <section class="constructor-details" id="constructor-detail">
@@ -215,6 +307,7 @@ delegate.</div>
 <h3>WSSpringServlet</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">WSSpringServlet</span>()</div>
+<div class="block">Instantiates a new WS spring servlet.</div>
 </div>
 </section>
 </li>
@@ -223,6 +316,11 @@ delegate.</div>
 <h3>WSSpringServlet</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">WSSpringServlet</span><wbr><span class="parameters">(org.springframework.web.context.WebApplicationContext&nbsp;webApplicationContext)</span></div>
+<div class="block">Instantiates a new WS spring servlet.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>webApplicationContext</code> - the web application context</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -268,6 +366,11 @@ delegate.</div>
 <h3>initWebApplicationContext</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="return-type">org.springframework.web.context.WebApplicationContext</span>&nbsp;<span class="element-name">initWebApplicationContext</span>()</div>
+<div class="block">Inits the web application context.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>the web application context</dd>
+</dl>
 </div>
 </section>
 </li>

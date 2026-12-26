@@ -54,9 +54,31 @@ loadScripts(document, 'script');</script>
 <div class="toc-header">Contents&nbsp;<input type="text" class="filter-input" disabled placeholder="Filter contents (type .)" aria-label="Filter table of contents" autocomplete="off" spellcheck="false"><input type="reset" class="reset-filter" disabled tabindex="-1" value="Reset"></div>
 <ol class="toc-list" tabindex="-1">
 <li><a href="#" tabindex="0">Description</a></li>
+<li><a href="#nested-class-summary" tabindex="0">Nested Class Summary</a></li>
 <li><a href="#field-summary" tabindex="0">Field Summary</a></li>
 <li><a href="#constructor-summary" tabindex="0">Constructor Summary</a></li>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
+<li><a href="#field-detail" tabindex="0">Field Details</a>
+<ol class="toc-list">
+<li><a href="#implType" tabindex="0">implType</a></li>
+<li><a href="#invoker" tabindex="0">invoker</a></li>
+<li><a href="#serviceName" tabindex="0">serviceName</a></li>
+<li><a href="#portName" tabindex="0">portName</a></li>
+<li><a href="#container" tabindex="0">container</a></li>
+<li><a href="#primaryWsdl" tabindex="0">primaryWsdl</a></li>
+<li><a href="#primaryWSDLResource" tabindex="0">primaryWSDLResource</a></li>
+<li><a href="#metadata" tabindex="0">metadata</a></li>
+<li><a href="#metadataResources" tabindex="0">metadataResources</a></li>
+<li><a href="#resolver" tabindex="0">resolver</a></li>
+<li><a href="#assembler" tabindex="0">assembler</a></li>
+<li><a href="#binding" tabindex="0">binding</a></li>
+<li><a href="#bindingID" tabindex="0">bindingID</a></li>
+<li><a href="#features" tabindex="0">features</a></li>
+<li><a href="#handlers" tabindex="0">handlers</a></li>
+<li><a href="#servletContext" tabindex="0">servletContext</a></li>
+<li><a href="#endpoint" tabindex="0">endpoint</a></li>
+</ol>
+</li>
 <li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
 <ol class="toc-list">
 <li><a href="#%3Cinit%3E()" tabindex="0">SpringService()</a></li>
@@ -81,6 +103,8 @@ loadScripts(document, 'script');</script>
 <li><a href="#setResolver(org.xml.sax.EntityResolver)" tabindex="0">setResolver(EntityResolver)</a></li>
 <li><a href="#getObject()" tabindex="0">getObject()</a></li>
 <li><a href="#afterPropertiesSet()" tabindex="0">afterPropertiesSet()</a></li>
+<li><a href="#resolveSDDocumentSource(java.lang.Object)" tabindex="0">resolveSDDocumentSource(Object)</a></li>
+<li><a href="#convertStringToSource(java.lang.String)" tabindex="0">convertStringToSource(String)</a></li>
 <li><a href="#isSingleton()" tabindex="0">isSingleton()</a></li>
 <li><a href="#getObjectType()" tabindex="0">getObjectType()</a></li>
 </ol>
@@ -114,10 +138,120 @@ implements org.springframework.beans.factory.FactoryBean&lt;com.sun.xml.ws.api.s
 </section>
 <section class="summary">
 <ul class="summary-list">
+<!-- ======== NESTED CLASS SUMMARY ======== -->
+<li>
+<section class="nested-class-summary" id="nested-class-summary">
+<h2>Nested Class Summary</h2>
+<div class="caption"><span>Nested Classes</span></div>
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Class</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color"><code>private class&nbsp;</code></div>
+<div class="col-second even-row-color"><code><a href="SpringService.ContainerWrapper.html" class="type-name-link" title="class in com.revinate.ws.spring">SpringService.ContainerWrapper</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The Class ContainerWrapper.</div>
+</div>
+</div>
+</section>
+</li>
 <!-- =========== FIELD SUMMARY =========== -->
 <li>
 <section class="field-summary" id="field-summary">
 <h2>Field Summary</h2>
+<div class="caption"><span>Fields</span></div>
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Field</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></code></div>
+<div class="col-second even-row-color"><code><a href="#assembler" class="member-name-link">assembler</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">Either <code>TubelineAssembler</code> or <code>TubelineAssemblerFactory</code>.</div>
+</div>
+<div class="col-first odd-row-color"><code>private com.sun.xml.ws.api.WSBinding</code></div>
+<div class="col-second odd-row-color"><code><a href="#binding" class="member-name-link">binding</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The binding.</div>
+</div>
+<div class="col-first even-row-color"><code>private com.sun.xml.ws.api.BindingID</code></div>
+<div class="col-second even-row-color"><code><a href="#bindingID" class="member-name-link">bindingID</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The binding ID.</div>
+</div>
+<div class="col-first odd-row-color"><code>private com.sun.xml.ws.api.server.Container</code></div>
+<div class="col-second odd-row-color"><code><a href="#container" class="member-name-link">container</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The container.</div>
+</div>
+<div class="col-first even-row-color"><code>private com.sun.xml.ws.api.server.WSEndpoint<wbr>&lt;?&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#endpoint" class="member-name-link">endpoint</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">Lazily created <code>WSEndpoint</code> instance.</div>
+</div>
+<div class="col-first odd-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;jakarta.xml.ws.WebServiceFeature&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#features" class="member-name-link">features</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The features.</div>
+</div>
+<div class="col-first even-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;jakarta.xml.ws.handler.Handler&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#handlers" class="member-name-link">handlers</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">Technically speaking, handlers belong to <code>WSBinding</code> and as such it should be configured there, but it's
+just more convenient to let people do so at this object, because often people use a stock binding ID constant
+instead of a configured <code>WSBinding</code> bean.</div>
+</div>
+<div class="col-first odd-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a><wbr>&lt;?&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#implType" class="member-name-link">implType</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The impl type.</div>
+</div>
+<div class="col-first even-row-color"><code>private com.sun.xml.ws.api.server.Invoker</code></div>
+<div class="col-second even-row-color"><code><a href="#invoker" class="member-name-link">invoker</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The invoker.</div>
+</div>
+<div class="col-first odd-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a><wbr>&lt;? extends com.sun.xml.ws.api.server.SDDocumentSource&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#metadata" class="member-name-link">metadata</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">Sources for the service's metadata.</div>
+</div>
+<div class="col-first even-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#metadataResources" class="member-name-link">metadataResources</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">Resources for the service's metadata.</div>
+</div>
+<div class="col-first odd-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/javax/xml/namespace/QName.html" title="class or interface in javax.xml.namespace" class="external-link">QName</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#portName" class="member-name-link">portName</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The port name.</div>
+</div>
+<div class="col-first even-row-color"><code>private com.sun.xml.ws.api.server.SDDocumentSource</code></div>
+<div class="col-second even-row-color"><code><a href="#primaryWsdl" class="member-name-link">primaryWsdl</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">Source for the service's primary WSDL.</div>
+</div>
+<div class="col-first odd-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#primaryWSDLResource" class="member-name-link">primaryWSDLResource</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">Resource for the service's primary WSDL.</div>
+</div>
+<div class="col-first even-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/org/xml/sax/EntityResolver.html" title="class or interface in org.xml.sax" class="external-link">EntityResolver</a></code></div>
+<div class="col-second even-row-color"><code><a href="#resolver" class="member-name-link">resolver</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">Entity resolver to use for resolving XML resources.</div>
+</div>
+<div class="col-first odd-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/javax/xml/namespace/QName.html" title="class or interface in javax.xml.namespace" class="external-link">QName</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#serviceName" class="member-name-link">serviceName</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The service name.</div>
+</div>
+<div class="col-first even-row-color"><code>private jakarta.servlet.ServletContext</code></div>
+<div class="col-second even-row-color"><code><a href="#servletContext" class="member-name-link">servletContext</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The servlet context.</div>
+</div>
+</div>
 <div class="inherited-list">
 <h3 id="fields-inherited-from-class-org.springframework.beans.factory.FactoryBean">Fields inherited from interface&nbsp;org.springframework.beans.factory.FactoryBean</h3>
 <code>OBJECT_TYPE_ATTRIBUTE</code></div>
@@ -132,7 +266,9 @@ implements org.springframework.beans.factory.FactoryBean&lt;com.sun.xml.ws.api.s
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">SpringService</a>()</code></div>
-<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-last even-row-color">
+<div class="block">Instantiates a new spring service.</div>
+</div>
 </div>
 </section>
 </li>
@@ -150,17 +286,27 @@ implements org.springframework.beans.factory.FactoryBean&lt;com.sun.xml.ws.api.s
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#afterPropertiesSet()" class="member-name-link">afterPropertiesSet</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Called automatically by Spring after all properties have been set, including <code>servletContext</code>.</div>
+<div class="block">Called automatically by Spring after all properties have been set, including <a href="#servletContext"><code>servletContext</code></a>.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>com.sun.xml.ws.api.server.WSEndpoint<wbr>&lt;?&gt;</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getObject()" class="member-name-link">getObject</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a><wbr>&lt;com.sun.xml.ws.api.server.WSEndpoint&gt;</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getObjectType()" class="member-name-link">getObjectType</a>()</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private com.sun.xml.ws.api.server.SDDocumentSource</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#convertStringToSource(java.lang.String)" class="member-name-link">convertStringToSource</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;resourceLocation)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Converts <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link"><code>String</code></a> into <code>SDDocumentSource</code>.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>com.sun.xml.ws.api.server.WSEndpoint<wbr>&lt;?&gt;</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getObject()" class="member-name-link">getObject</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isSingleton()" class="member-name-link">isSingleton</a>()</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a><wbr>&lt;com.sun.xml.ws.api.server.WSEndpoint&gt;</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getObjectType()" class="member-name-link">getObjectType</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isSingleton()" class="member-name-link">isSingleton</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private com.sun.xml.ws.api.server.SDDocumentSource</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#resolveSDDocumentSource(java.lang.Object)" class="member-name-link">resolveSDDocumentSource</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;resource)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Resolves a resource (<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link"><code>String</code></a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link"><code>URL</code></a>, or <code>SDDocumentSource</code>) to a <code>SDDocumentSource</code>.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setAssembler(java.lang.Object)" class="member-name-link">setAssembler</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;assembler)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
@@ -249,6 +395,194 @@ implements org.springframework.beans.factory.FactoryBean&lt;com.sun.xml.ws.api.s
 </section>
 <section class="details">
 <ul class="details-list">
+<!-- ============ FIELD DETAIL =========== -->
+<li>
+<section class="field-details" id="field-detail">
+<h2>Field Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="implType">
+<h3>implType</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="annotations">@NotNull
+</span><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;</span>&nbsp;<span class="element-name">implType</span></div>
+<div class="block">The impl type.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="invoker">
+<h3>invoker</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.server.Invoker</span>&nbsp;<span class="element-name">invoker</span></div>
+<div class="block">The invoker.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="serviceName">
+<h3>serviceName</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/javax/xml/namespace/QName.html" title="class or interface in javax.xml.namespace" class="external-link">QName</a></span>&nbsp;<span class="element-name">serviceName</span></div>
+<div class="block">The service name.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="portName">
+<h3>portName</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/javax/xml/namespace/QName.html" title="class or interface in javax.xml.namespace" class="external-link">QName</a></span>&nbsp;<span class="element-name">portName</span></div>
+<div class="block">The port name.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="container">
+<h3>container</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.server.Container</span>&nbsp;<span class="element-name">container</span></div>
+<div class="block">The container.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="primaryWsdl">
+<h3>primaryWsdl</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.server.SDDocumentSource</span>&nbsp;<span class="element-name">primaryWsdl</span></div>
+<div class="block">Source for the service's primary WSDL. Set by <a href="#afterPropertiesSet()"><code>afterPropertiesSet()</code></a>.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="primaryWSDLResource">
+<h3>primaryWSDLResource</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span>&nbsp;<span class="element-name">primaryWSDLResource</span></div>
+<div class="block">Resource for the service's primary WSDL.</div>
+<dl class="notes">
+<dt>See Also:</dt>
+<dd>
+<ul class="tag-list">
+<li><a href="#setPrimaryWsdl(java.lang.Object)"><code>setPrimaryWsdl(Object)</code></a></li>
+</ul>
+</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="metadata">
+<h3>metadata</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;? extends com.sun.xml.ws.api.server.SDDocumentSource&gt;</span>&nbsp;<span class="element-name">metadata</span></div>
+<div class="block">Sources for the service's metadata. Set by <a href="#afterPropertiesSet()"><code>afterPropertiesSet()</code></a>.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="metadataResources">
+<h3>metadataResources</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;</span>&nbsp;<span class="element-name">metadataResources</span></div>
+<div class="block">Resources for the service's metadata.</div>
+<dl class="notes">
+<dt>See Also:</dt>
+<dd>
+<ul class="tag-list-long">
+<li><a href="#setMetadata(java.util.Collection)"><code>setMetadata(java.util.Collection)</code></a></li>
+</ul>
+</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="resolver">
+<h3>resolver</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/org/xml/sax/EntityResolver.html" title="class or interface in org.xml.sax" class="external-link">EntityResolver</a></span>&nbsp;<span class="element-name">resolver</span></div>
+<div class="block">Entity resolver to use for resolving XML resources.</div>
+<dl class="notes">
+<dt>See Also:</dt>
+<dd>
+<ul class="tag-list-long">
+<li><a href="#setResolver(org.xml.sax.EntityResolver)"><code>setResolver(org.xml.sax.EntityResolver)</code></a></li>
+</ul>
+</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="assembler">
+<h3>assembler</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span>&nbsp;<span class="element-name">assembler</span></div>
+<div class="block">Either <code>TubelineAssembler</code> or <code>TubelineAssemblerFactory</code>.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="binding">
+<h3>binding</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.WSBinding</span>&nbsp;<span class="element-name">binding</span></div>
+<div class="block">The binding.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="bindingID">
+<h3>bindingID</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.BindingID</span>&nbsp;<span class="element-name">bindingID</span></div>
+<div class="block">The binding ID.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="features">
+<h3>features</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;jakarta.xml.ws.WebServiceFeature&gt;</span>&nbsp;<span class="element-name">features</span></div>
+<div class="block">The features.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="handlers">
+<h3>handlers</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;jakarta.xml.ws.handler.Handler&gt;</span>&nbsp;<span class="element-name">handlers</span></div>
+<div class="block">Technically speaking, handlers belong to <code>WSBinding</code> and as such it should be configured there, but it's
+just more convenient to let people do so at this object, because often people use a stock binding ID constant
+instead of a configured <code>WSBinding</code> bean.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="servletContext">
+<h3>servletContext</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">jakarta.servlet.ServletContext</span>&nbsp;<span class="element-name">servletContext</span></div>
+<div class="block">The servlet context.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="endpoint">
+<h3>endpoint</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.server.WSEndpoint&lt;?&gt;</span>&nbsp;<span class="element-name">endpoint</span></div>
+<div class="block">Lazily created <code>WSEndpoint</code> instance.</div>
+</div>
+</section>
+</li>
+</ul>
+</section>
+</li>
 <!-- ========= CONSTRUCTOR DETAIL ======== -->
 <li>
 <section class="constructor-details" id="constructor-detail">
@@ -259,6 +593,7 @@ implements org.springframework.beans.factory.FactoryBean&lt;com.sun.xml.ws.api.s
 <h3>SpringService</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SpringService</span>()</div>
+<div class="block">Instantiates a new spring service.</div>
 </div>
 </section>
 </li>
@@ -289,6 +624,10 @@ implements org.springframework.beans.factory.FactoryBean&lt;com.sun.xml.ws.api.s
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setImpl</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&nbsp;implType)</span></div>
 <div class="block">Fully qualified class name of the SEI class. Required.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>implType</code> - the new impl</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -298,6 +637,10 @@ implements org.springframework.beans.factory.FactoryBean&lt;com.sun.xml.ws.api.s
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setBean</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;sei)</span></div>
 <div class="block">Sets the bean that implements the web service methods.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>sei</code> - the new bean</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -308,6 +651,10 @@ implements org.springframework.beans.factory.FactoryBean&lt;com.sun.xml.ws.api.s
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setInvoker</span><wbr><span class="parameters">(com.sun.xml.ws.api.server.Invoker&nbsp;invoker)</span></div>
 <div class="block">Sets <code>Invoker</code> for this endpoint. Defaults to <code>the standard
 invoker</code>.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>invoker</code> - the new invoker</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -321,6 +668,10 @@ invoker</code>.</div>
 This is an advanced configuration option for those who would like to control what processing JAX-WS runtime
 performs. The default value is <code>null</code>, in which case the <code>TubelineAssemblerFactory</code> is looked up from
 the <code>META-INF/services</code>.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>assembler</code> - the new assembler</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -330,6 +681,10 @@ the <code>META-INF/services</code>.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setServiceName</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/javax/xml/namespace/QName.html" title="class or interface in javax.xml.namespace" class="external-link">QName</a>&nbsp;serviceName)</span></div>
 <div class="block">Sets the service name of this endpoint. Defaults to the name inferred from the impl attribute.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>serviceName</code> - the new service name</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -339,6 +694,10 @@ the <code>META-INF/services</code>.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setPortName</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/javax/xml/namespace/QName.html" title="class or interface in javax.xml.namespace" class="external-link">QName</a>&nbsp;portName)</span></div>
 <div class="block">Sets the port name of this endpoint. Defaults to the name inferred from the impl attribute.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>portName</code> - the new port name</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -348,6 +707,10 @@ the <code>META-INF/services</code>.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setContainer</span><wbr><span class="parameters">(com.sun.xml.ws.api.server.Container&nbsp;container)</span></div>
 <div class="block">Sets the custom <code>Container</code>. Optional.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>container</code> - the new container</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -357,6 +720,10 @@ the <code>META-INF/services</code>.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setBinding</span><wbr><span class="parameters">(com.sun.xml.ws.api.WSBinding&nbsp;binding)</span></div>
 <div class="block">Accepts an externally configured <code>WSBinding</code> for advanced users.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>binding</code> - the new binding</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -371,6 +738,8 @@ the <code>META-INF/services</code>.</div>
 If none is specified, <code>BindingType</code> annotation on SEI is consulted. If that fails,
 <code>SOAPBinding.SOAP11HTTP_BINDING</code>.</div>
 <dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>id</code> - the new binding ID</dd>
 <dt>See Also:</dt>
 <dd>
 <ul class="tag-list">
@@ -389,6 +758,10 @@ If none is specified, <code>BindingType</code> annotation on SEI is consulted. I
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setFeatures</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;jakarta.xml.ws.WebServiceFeature&gt;&nbsp;features)</span></div>
 <div class="block"><code>WebServiceFeature</code>s that are activated in this endpoint.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>features</code> - the new features</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -402,6 +775,10 @@ If none is specified, <code>BindingType</code> annotation on SEI is consulted. I
 If there's just one handler and that handler is declared elsewhere, you can use this as a nested attribute like
 <code>handlers="#myHandler"</code>. Or otherwise a nested &lt;bean&gt; or &lt;ref&gt; tag can be used to specify
 multiple handlers.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>handlers</code> - the new handlers</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -420,8 +797,10 @@ It can be either <a href="https://docs.oracle.com/en/java/javase/17/docs/api/jav
 If <code>primaryWsdl</code> is a <code>String</code>, <code>ServletContext</code> (if available) and
 <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ClassLoader.html" title="class or interface in java.lang" class="external-link"><code>ClassLoader</code></a> are searched for this path, then failing that, it's treated as an absolute <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link"><code>URL</code></a>.</div>
 <dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>primaryWsdl</code> - the new primary wsdl</dd>
 <dt>Throws:</dt>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html" title="class or interface in java.io" class="external-link">IOException</a></code></dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html" title="class or interface in java.io" class="external-link">IOException</a></code> - Signals that an I/O exception has occurred.</dd>
 </dl>
 </div>
 </section>
@@ -437,6 +816,10 @@ The collection can contain <a href="https://docs.oracle.com/en/java/javase/17/do
 <p>
 If element is a <code>String</code>, <code>ServletContext</code> (if available) and <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ClassLoader.html" title="class or interface in java.lang" class="external-link"><code>ClassLoader</code></a> are searched
 for this path, then failing that, it's treated as an absolute <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link"><code>URL</code></a>.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>metadata</code> - the new metadata</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -449,6 +832,10 @@ for this path, then failing that, it's treated as an absolute <a href="https://d
 <p>
 If omitted, the default catalog resolver is created by looking at <code>/WEB-INF/jax-ws-catalog.xml</code> (if we
 run as a servlet) or <code>/META-INF/jax-ws-catalog.xml</code> (otherwise.)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>resolver</code> - the new resolver</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -473,9 +860,9 @@ run as a servlet) or <code>/META-INF/jax-ws-catalog.xml</code> (otherwise.)</div
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">afterPropertiesSet</span>()
                         throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
-<div class="block">Called automatically by Spring after all properties have been set, including <code>servletContext</code>. This
-implementation creates <code>SDDocumentSource</code>s from the <code>primaryWSDLResource</code> and
-<code>metadataResources</code> properties, if provided.
+<div class="block">Called automatically by Spring after all properties have been set, including <a href="#servletContext"><code>servletContext</code></a>. This
+implementation creates <code>SDDocumentSource</code>s from the <a href="#primaryWSDLResource"><code>primaryWSDLResource</code></a> and
+<a href="#metadataResources"><code>metadataResources</code></a> properties, if provided.
 <p>
 See <a href="#setMetadata(java.util.Collection)"><code>setMetadata(java.util.Collection)</code></a> and <a href="#setPrimaryWsdl(java.lang.Object)"><code>setPrimaryWsdl(Object)</code></a> for conversion rules.</div>
 <dl class="notes">
@@ -483,13 +870,61 @@ See <a href="#setMetadata(java.util.Collection)"><code>setMetadata(java.util.Col
 <dd><code>afterPropertiesSet</code>&nbsp;in interface&nbsp;<code>org.springframework.beans.factory.InitializingBean</code></dd>
 <dt>Throws:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code> - if an error occurs while creating <code>SDDocumentSource</code>s from the
-            <code>primaryWSDLResource</code> and <code>metadataResources</code> properties</dd>
+            <a href="#primaryWSDLResource"><code>primaryWSDLResource</code></a> and <a href="#metadataResources"><code>metadataResources</code></a> properties</dd>
 <dt>See Also:</dt>
 <dd>
 <ul class="tag-list-long">
-<li><code>resolveSDDocumentSource(Object)</code></li>
+<li><a href="#resolveSDDocumentSource(java.lang.Object)"><code>resolveSDDocumentSource(Object)</code></a></li>
 </ul>
 </dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="resolveSDDocumentSource(java.lang.Object)">
+<h3>resolveSDDocumentSource</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.server.SDDocumentSource</span>&nbsp;<span class="element-name">resolveSDDocumentSource</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;resource)</span></div>
+<div class="block">Resolves a resource (<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link"><code>String</code></a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link"><code>URL</code></a>, or <code>SDDocumentSource</code>) to a <code>SDDocumentSource</code>.
+<p>
+See <a href="#convertStringToSource(java.lang.String)"><code>convertStringToSource(String)</code></a> for processing rules relating to a <code>String</code> argument.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>resource</code> - the <code>String</code>, <code>URL</code>, or <code>SDDocumentSource</code> to resolve</dd>
+<dt>Returns:</dt>
+<dd>a <code>SDDocumentSource</code> for the provided <code>resource</code></dd>
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class or interface in java.lang" class="external-link">IllegalArgumentException</a></code> - if <code>resource</code> is not an instance of <code>String</code>, <code>URL</code>, or
+            <code>SDDocumentSource</code></dd>
+<dt>See Also:</dt>
+<dd>
+<ul class="tag-list-long">
+<li><a href="#convertStringToSource(java.lang.String)"><code>convertStringToSource(String)</code></a></li>
+<li><code>SDDocumentSource.create(java.net.URL)</code></li>
+</ul>
+</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="convertStringToSource(java.lang.String)">
+<h3>convertStringToSource</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.server.SDDocumentSource</span>&nbsp;<span class="element-name">convertStringToSource</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;resourceLocation)</span></div>
+<div class="block">Converts <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link"><code>String</code></a> into <code>SDDocumentSource</code>.
+<p>
+If <code>resourceLocation</code> is a <code>String</code>, <code>ServletContext</code> (if available) and
+<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ClassLoader.html" title="class or interface in java.lang" class="external-link"><code>ClassLoader</code></a> are searched for this path, then failing that, it's treated as an absolute <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link"><code>URL</code></a>.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>resourceLocation</code> - the resource location</dd>
+<dt>Returns:</dt>
+<dd>the SD document source</dd>
+<dt>Throws:</dt>
+<dd><code>com.sun.xml.ws.server.ServerRtException</code> - if <code>resourceLocation</code> cannot be resolved through <code>ServletContext</code> (if available),
+            <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ClassLoader.html" title="class or interface in java.lang" class="external-link"><code>ClassLoader</code></a>, or as an absolute <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link"><code>URL</code></a>.</dd>
 </dl>
 </div>
 </section>

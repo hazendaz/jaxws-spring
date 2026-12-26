@@ -54,11 +54,27 @@ loadScripts(document, 'script');</script>
 <div class="toc-header">Contents&nbsp;<input type="text" class="filter-input" disabled placeholder="Filter contents (type .)" aria-label="Filter table of contents" autocomplete="off" spellcheck="false"><input type="reset" class="reset-filter" disabled tabindex="-1" value="Reset"></div>
 <ol class="toc-list" tabindex="-1">
 <li><a href="#" tabindex="0">Description</a></li>
+<li><a href="#nested-class-summary" tabindex="0">Nested Class Summary</a></li>
 <li><a href="#constructor-summary" tabindex="0">Constructor Summary</a></li>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
 <li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
 <ol class="toc-list">
 <li><a href="#%3Cinit%3E()" tabindex="0">WSSpringServletTest()</a></li>
+</ol>
+</li>
+<li><a href="#method-detail" tabindex="0">Method Details</a>
+<ol class="toc-list">
+<li><a href="#setApplicationContextInjectsOnlyWebApplicationContext()" tabindex="0">setApplicationContextInjectsOnlyWebApplicationContext()</a></li>
+<li><a href="#initWebApplicationContextReturnsExistingContext()" tabindex="0">initWebApplicationContextReturnsExistingContext()</a></li>
+<li><a href="#initResolvesContextFromServletContextAndCreatesDelegate()" tabindex="0">initResolvesContextFromServletContextAndCreatesDelegate()</a></li>
+<li><a href="#destroyClosesOwnedContextAndAlwaysDestroysDelegate()" tabindex="0">destroyClosesOwnedContextAndAlwaysDestroysDelegate()</a></li>
+<li><a href="#destroyDoesNotCloseInjectedContext()" tabindex="0">destroyDoesNotCloseInjectedContext()</a></li>
+<li><a href="#httpMethodsDelegateToWSServletDelegate()" tabindex="0">httpMethodsDelegateToWSServletDelegate()</a></li>
+<li><a href="#readField(java.lang.Object,java.lang.String)" tabindex="0">readField(Object, String)</a></li>
+<li><a href="#writeField(java.lang.Object,java.lang.String,java.lang.Object)" tabindex="0">writeField(Object, String, Object)</a></li>
+<li><a href="#servletContext(java.util.Map)" tabindex="0">servletContext(Map)</a></li>
+<li><a href="#proxy(java.lang.Class)" tabindex="0">proxy(Class)</a></li>
+<li><a href="#proxy(java.lang.Class,com.revinate.ws.spring.internal.WSSpringServletTest.Invocations)" tabindex="0">proxy(Class, WSSpringServletTest.Invocations)</a></li>
 </ol>
 </li>
 </ol>
@@ -81,6 +97,33 @@ loadScripts(document, 'script');</script>
 </section>
 <section class="summary">
 <ul class="summary-list">
+<!-- ======== NESTED CLASS SUMMARY ======== -->
+<li>
+<section class="nested-class-summary" id="nested-class-summary">
+<h2>Nested Class Summary</h2>
+<div class="caption"><span>Nested Classes</span></div>
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Class</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color"><code>private static interface&nbsp;</code></div>
+<div class="col-second even-row-color"><code><a href="WSSpringServletTest.Invocations.html" class="type-name-link" title="interface in com.revinate.ws.spring.internal">WSSpringServletTest.Invocations</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The Interface Invocations.</div>
+</div>
+<div class="col-first odd-row-color"><code>private static final class&nbsp;</code></div>
+<div class="col-second odd-row-color"><code><a href="WSSpringServletTest.RecordingDelegate.html" class="type-name-link" title="class in com.revinate.ws.spring.internal">WSSpringServletTest.RecordingDelegate</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The Class RecordingDelegate.</div>
+</div>
+<div class="col-first even-row-color"><code>private static final class&nbsp;</code></div>
+<div class="col-second even-row-color"><code><a href="WSSpringServletTest.SimpleServletConfig.html" class="type-name-link" title="class in com.revinate.ws.spring.internal">WSSpringServletTest.SimpleServletConfig</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The Class SimpleServletConfig.</div>
+</div>
+</div>
+</section>
+</li>
 <!-- ======== CONSTRUCTOR SUMMARY ======== -->
 <li>
 <section class="constructor-summary" id="constructor-summary">
@@ -90,7 +133,9 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">WSSpringServletTest</a>()</code></div>
-<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-last even-row-color">
+<div class="block">Instantiates a new ws spring servlet test.</div>
+</div>
 </div>
 </section>
 </li>
@@ -98,6 +143,75 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="method-summary" id="method-summary">
 <h2>Method Summary</h2>
+<div id="method-summary-table">
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab1" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab1', 3)" class="table-tab">Static Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab4" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab4', 3)" class="table-tab">Concrete Methods</button></div>
+<div id="method-summary-table.tabpanel" role="tabpanel" aria-labelledby="method-summary-table-tab0">
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Method</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>(package private) void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#destroyClosesOwnedContextAndAlwaysDestroysDelegate()" class="member-name-link">destroyClosesOwnedContextAndAlwaysDestroysDelegate</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Destroy closes owned context and always destroys delegate.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>(package private) void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#destroyDoesNotCloseInjectedContext()" class="member-name-link">destroyDoesNotCloseInjectedContext</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Destroy does not close injected context.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>(package private) void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#httpMethodsDelegateToWSServletDelegate()" class="member-name-link">httpMethodsDelegateToWSServletDelegate</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Http methods delegate to WS servlet delegate.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>(package private) void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#initResolvesContextFromServletContextAndCreatesDelegate()" class="member-name-link">initResolvesContextFromServletContextAndCreatesDelegate</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Inits the resolves context from servlet context and creates delegate.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>(package private) void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#initWebApplicationContextReturnsExistingContext()" class="member-name-link">initWebApplicationContextReturnsExistingContext</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Inits the web application context returns existing context.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>private static &lt;T&gt;&nbsp;T</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#proxy(java.lang.Class)" class="member-name-link">proxy</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;T&gt;&nbsp;type)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
+<div class="block">Proxy.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>private static &lt;T&gt;&nbsp;T</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#proxy(java.lang.Class,com.revinate.ws.spring.internal.WSSpringServletTest.Invocations)" class="member-name-link">proxy</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;T&gt;&nbsp;type,
+ <a href="WSSpringServletTest.Invocations.html" title="interface in com.revinate.ws.spring.internal">WSSpringServletTest.Invocations</a>&nbsp;invocations)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
+<div class="block">Proxy.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#readField(java.lang.Object,java.lang.String)" class="member-name-link">readField</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;target,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Read field.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>private static jakarta.servlet.ServletContext</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#servletContext(java.util.Map)" class="member-name-link">servletContext</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;attributes)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
+<div class="block">Servlet context.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>(package private) void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setApplicationContextInjectsOnlyWebApplicationContext()" class="member-name-link">setApplicationContextInjectsOnlyWebApplicationContext</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Sets the application context injects only web application context.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#writeField(java.lang.Object,java.lang.String,java.lang.Object)" class="member-name-link">writeField</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;target,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;value)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Write field.</div>
+</div>
+</div>
+</div>
+</div>
 <div class="inherited-list">
 <h3 id="methods-inherited-from-class-java.lang.Object">Methods inherited from class&nbsp;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#method-summary" title="class or interface in java.lang" class="external-link">Object</a></h3>
 <code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()" title="class or interface in java.lang" class="external-link">clone</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)" title="class or interface in java.lang" class="external-link">equals</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()" title="class or interface in java.lang" class="external-link">finalize</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()" title="class or interface in java.lang" class="external-link">getClass</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()" title="class or interface in java.lang" class="external-link">hashCode</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()" title="class or interface in java.lang" class="external-link">notify</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()" title="class or interface in java.lang" class="external-link">notifyAll</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()" title="class or interface in java.lang" class="external-link">toString</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int)" title="class or interface in java.lang" class="external-link">wait</a></code></div>
@@ -117,6 +231,191 @@ loadScripts(document, 'script');</script>
 <h3>WSSpringServletTest</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">WSSpringServletTest</span>()</div>
+<div class="block">Instantiates a new ws spring servlet test.</div>
+</div>
+</section>
+</li>
+</ul>
+</section>
+</li>
+<!-- ============ METHOD DETAIL ========== -->
+<li>
+<section class="method-details" id="method-detail">
+<h2>Method Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="setApplicationContextInjectsOnlyWebApplicationContext()">
+<h3>setApplicationContextInjectsOnlyWebApplicationContext</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="annotations">@Test
+</span><span class="return-type">void</span>&nbsp;<span class="element-name">setApplicationContextInjectsOnlyWebApplicationContext</span>()
+                                                    throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
+<div class="block">Sets the application context injects only web application context.</div>
+<dl class="notes">
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code> - the exception</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="initWebApplicationContextReturnsExistingContext()">
+<h3>initWebApplicationContextReturnsExistingContext</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="annotations">@Test
+</span><span class="return-type">void</span>&nbsp;<span class="element-name">initWebApplicationContextReturnsExistingContext</span>()</div>
+<div class="block">Inits the web application context returns existing context.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="initResolvesContextFromServletContextAndCreatesDelegate()">
+<h3>initResolvesContextFromServletContextAndCreatesDelegate</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="annotations">@Test
+</span><span class="return-type">void</span>&nbsp;<span class="element-name">initResolvesContextFromServletContextAndCreatesDelegate</span>()
+                                                      throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
+<div class="block">Inits the resolves context from servlet context and creates delegate.</div>
+<dl class="notes">
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code> - the exception</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="destroyClosesOwnedContextAndAlwaysDestroysDelegate()">
+<h3>destroyClosesOwnedContextAndAlwaysDestroysDelegate</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="annotations">@Test
+</span><span class="return-type">void</span>&nbsp;<span class="element-name">destroyClosesOwnedContextAndAlwaysDestroysDelegate</span>()
+                                                 throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
+<div class="block">Destroy closes owned context and always destroys delegate.</div>
+<dl class="notes">
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code> - the exception</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="destroyDoesNotCloseInjectedContext()">
+<h3>destroyDoesNotCloseInjectedContext</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="annotations">@Test
+</span><span class="return-type">void</span>&nbsp;<span class="element-name">destroyDoesNotCloseInjectedContext</span>()
+                                 throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
+<div class="block">Destroy does not close injected context.</div>
+<dl class="notes">
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code> - the exception</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="httpMethodsDelegateToWSServletDelegate()">
+<h3>httpMethodsDelegateToWSServletDelegate</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="annotations">@Test
+</span><span class="return-type">void</span>&nbsp;<span class="element-name">httpMethodsDelegateToWSServletDelegate</span>()
+                                     throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
+<div class="block">Http methods delegate to WS servlet delegate.</div>
+<dl class="notes">
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code> - the exception</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="readField(java.lang.Object,java.lang.String)">
+<h3>readField</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span>&nbsp;<span class="element-name">readField</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;target,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</span>
+                  throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
+<div class="block">Read field.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>target</code> - the target</dd>
+<dd><code>name</code> - the name</dd>
+<dt>Returns:</dt>
+<dd>the object</dd>
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code> - the exception</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="writeField(java.lang.Object,java.lang.String,java.lang.Object)">
+<h3>writeField</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">writeField</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;target,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;value)</span>
+                 throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></span></div>
+<div class="block">Write field.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>target</code> - the target</dd>
+<dd><code>name</code> - the name</dd>
+<dd><code>value</code> - the value</dd>
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html" title="class or interface in java.lang" class="external-link">Exception</a></code> - the exception</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="servletContext(java.util.Map)">
+<h3>servletContext</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static</span>&nbsp;<span class="return-type">jakarta.servlet.ServletContext</span>&nbsp;<span class="element-name">servletContext</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;attributes)</span></div>
+<div class="block">Servlet context.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>attributes</code> - the attributes</dd>
+<dt>Returns:</dt>
+<dd>the servlet context</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="proxy(java.lang.Class)">
+<h3>proxy</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>&nbsp;<span class="return-type">T</span>&nbsp;<span class="element-name">proxy</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;T&gt;&nbsp;type)</span></div>
+<div class="block">Proxy.</div>
+<dl class="notes">
+<dt>Type Parameters:</dt>
+<dd><span id="proxy(java.lang.Class)-type-param-T"><code>T</code> - the generic type</span></dd>
+<dt>Parameters:</dt>
+<dd><code>type</code> - the type</dd>
+<dt>Returns:</dt>
+<dd>the t</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="proxy(java.lang.Class,com.revinate.ws.spring.internal.WSSpringServletTest.Invocations)">
+<h3>proxy</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>&nbsp;<span class="return-type">T</span>&nbsp;<span class="element-name">proxy</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;T&gt;&nbsp;type,
+ <a href="WSSpringServletTest.Invocations.html" title="interface in com.revinate.ws.spring.internal">WSSpringServletTest.Invocations</a>&nbsp;invocations)</span></div>
+<div class="block">Proxy.</div>
+<dl class="notes">
+<dt>Type Parameters:</dt>
+<dd><span id="proxy(java.lang.Class,com.revinate.ws.spring.internal.WSSpringServletTest.Invocations)-type-param-T"><code>T</code> - the generic type</span></dd>
+<dt>Parameters:</dt>
+<dd><code>type</code> - the type</dd>
+<dd><code>invocations</code> - the invocations</dd>
+<dt>Returns:</dt>
+<dd>the t</dd>
+</dl>
 </div>
 </section>
 </li>

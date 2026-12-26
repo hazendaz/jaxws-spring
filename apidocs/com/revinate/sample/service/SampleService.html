@@ -55,8 +55,16 @@ loadScripts(document, 'script');</script>
 <ol class="toc-list" tabindex="-1">
 <li><a href="#" tabindex="0">Description</a></li>
 <li><a href="#nested-class-summary" tabindex="0">Nested Class Summary</a></li>
+<li><a href="#field-summary" tabindex="0">Field Summary</a></li>
 <li><a href="#constructor-summary" tabindex="0">Constructor Summary</a></li>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
+<li><a href="#field-detail" tabindex="0">Field Details</a>
+<ol class="toc-list">
+<li><a href="#SAMPLESERVICE_WSDL_LOCATION" tabindex="0">SAMPLESERVICE_WSDL_LOCATION</a></li>
+<li><a href="#SAMPLESERVICE_EXCEPTION" tabindex="0">SAMPLESERVICE_EXCEPTION</a></li>
+<li><a href="#SAMPLESERVICE_QNAME" tabindex="0">SAMPLESERVICE_QNAME</a></li>
+</ol>
+</li>
 <li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
 <ol class="toc-list">
 <li><a href="#%3Cinit%3E()" tabindex="0">SampleService()</a></li>
@@ -73,6 +81,7 @@ loadScripts(document, 'script');</script>
 <li><a href="#getFibonacciPort(jakarta.xml.ws.WebServiceFeature...)" tabindex="0">getFibonacciPort(WebServiceFeature...)</a></li>
 <li><a href="#getFactorialPort()" tabindex="0">getFactorialPort()</a></li>
 <li><a href="#getFactorialPort(jakarta.xml.ws.WebServiceFeature...)" tabindex="0">getFactorialPort(WebServiceFeature...)</a></li>
+<li><a href="#__getWsdlLocation()" tabindex="0">__getWsdlLocation()</a></li>
 </ol>
 </li>
 </ol>
@@ -111,6 +120,27 @@ Generated source version: 3.0</div>
 <code>jakarta.xml.ws.Service.Mode</code></div>
 </section>
 </li>
+<!-- =========== FIELD SUMMARY =========== -->
+<li>
+<section class="field-summary" id="field-summary">
+<h2>Field Summary</h2>
+<div class="caption"><span>Fields</span></div>
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Field</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color"><code>private static final jakarta.xml.ws.WebServiceException</code></div>
+<div class="col-second even-row-color"><code><a href="#SAMPLESERVICE_EXCEPTION" class="member-name-link">SAMPLESERVICE_EXCEPTION</a></code></div>
+<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-first odd-row-color"><code>private static final <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/javax/xml/namespace/QName.html" title="class or interface in javax.xml.namespace" class="external-link">QName</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#SAMPLESERVICE_QNAME" class="member-name-link">SAMPLESERVICE_QNAME</a></code></div>
+<div class="col-last odd-row-color">&nbsp;</div>
+<div class="col-first even-row-color"><code>private static final <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link">URL</a></code></div>
+<div class="col-second even-row-color"><code><a href="#SAMPLESERVICE_WSDL_LOCATION" class="member-name-link">SAMPLESERVICE_WSDL_LOCATION</a></code></div>
+<div class="col-last even-row-color">&nbsp;</div>
+</div>
+</section>
+</li>
 <!-- ======== CONSTRUCTOR SUMMARY ======== -->
 <li>
 <section class="constructor-summary" id="constructor-summary">
@@ -143,24 +173,27 @@ Generated source version: 3.0</div>
 <section class="method-summary" id="method-summary">
 <h2>Method Summary</h2>
 <div id="method-summary-table">
-<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab4" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab4', 3)" class="table-tab">Concrete Methods</button></div>
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab1" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab1', 3)" class="table-tab">Static Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab4" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab4', 3)" class="table-tab">Concrete Methods</button></div>
 <div id="method-summary-table.tabpanel" role="tabpanel" aria-labelledby="method-summary-table-tab0">
 <div class="summary-table three-column-summary">
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="FactorialPort.html" title="interface in com.revinate.sample.service">FactorialPort</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFactorialPort()" class="member-name-link">getFactorialPort</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>private static <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link">URL</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#__getWsdlLocation()" class="member-name-link">__getWsdlLocation</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="FactorialPort.html" title="interface in com.revinate.sample.service">FactorialPort</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFactorialPort(jakarta.xml.ws.WebServiceFeature...)" class="member-name-link">getFactorialPort</a><wbr>(jakarta.xml.ws.WebServiceFeature...&nbsp;features)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFactorialPort()" class="member-name-link">getFactorialPort</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="FibonacciPort.html" title="interface in com.revinate.sample.service">FibonacciPort</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFibonacciPort()" class="member-name-link">getFibonacciPort</a>()</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="FactorialPort.html" title="interface in com.revinate.sample.service">FactorialPort</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFactorialPort(jakarta.xml.ws.WebServiceFeature...)" class="member-name-link">getFactorialPort</a><wbr>(jakarta.xml.ws.WebServiceFeature...&nbsp;features)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="FibonacciPort.html" title="interface in com.revinate.sample.service">FibonacciPort</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFibonacciPort(jakarta.xml.ws.WebServiceFeature...)" class="member-name-link">getFibonacciPort</a><wbr>(jakarta.xml.ws.WebServiceFeature...&nbsp;features)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFibonacciPort()" class="member-name-link">getFibonacciPort</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="FibonacciPort.html" title="interface in com.revinate.sample.service">FibonacciPort</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getFibonacciPort(jakarta.xml.ws.WebServiceFeature...)" class="member-name-link">getFibonacciPort</a><wbr>(jakarta.xml.ws.WebServiceFeature...&nbsp;features)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 </div>
 </div>
 </div>
@@ -176,6 +209,38 @@ Generated source version: 3.0</div>
 </section>
 <section class="details">
 <ul class="details-list">
+<!-- ============ FIELD DETAIL =========== -->
+<li>
+<section class="field-details" id="field-detail">
+<h2>Field Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="SAMPLESERVICE_WSDL_LOCATION">
+<h3>SAMPLESERVICE_WSDL_LOCATION</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link">URL</a></span>&nbsp;<span class="element-name">SAMPLESERVICE_WSDL_LOCATION</span></div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="SAMPLESERVICE_EXCEPTION">
+<h3>SAMPLESERVICE_EXCEPTION</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type">jakarta.xml.ws.WebServiceException</span>&nbsp;<span class="element-name">SAMPLESERVICE_EXCEPTION</span></div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="SAMPLESERVICE_QNAME">
+<h3>SAMPLESERVICE_QNAME</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.xml/javax/xml/namespace/QName.html" title="class or interface in javax.xml.namespace" class="external-link">QName</a></span>&nbsp;<span class="element-name">SAMPLESERVICE_QNAME</span></div>
+</div>
+</section>
+</li>
+</ul>
+</section>
+</li>
 <!-- ========= CONSTRUCTOR DETAIL ======== -->
 <li>
 <section class="constructor-details" id="constructor-detail">
@@ -294,6 +359,14 @@ Generated source version: 3.0</div>
 <dt>Returns:</dt>
 <dd>returns FactorialPort</dd>
 </dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="__getWsdlLocation()">
+<h3>__getWsdlLocation</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URL.html" title="class or interface in java.net" class="external-link">URL</a></span>&nbsp;<span class="element-name">__getWsdlLocation</span>()</div>
 </div>
 </section>
 </li>

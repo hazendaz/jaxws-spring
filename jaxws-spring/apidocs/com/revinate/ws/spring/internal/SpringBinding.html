@@ -54,8 +54,16 @@ loadScripts(document, 'script');</script>
 <div class="toc-header">Contents&nbsp;<input type="text" class="filter-input" disabled placeholder="Filter contents (type .)" aria-label="Filter table of contents" autocomplete="off" spellcheck="false"><input type="reset" class="reset-filter" disabled tabindex="-1" value="Reset"></div>
 <ol class="toc-list" tabindex="-1">
 <li><a href="#" tabindex="0">Description</a></li>
+<li><a href="#field-summary" tabindex="0">Field Summary</a></li>
 <li><a href="#constructor-summary" tabindex="0">Constructor Summary</a></li>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
+<li><a href="#field-detail" tabindex="0">Field Details</a>
+<ol class="toc-list">
+<li><a href="#beanName" tabindex="0">beanName</a></li>
+<li><a href="#urlPattern" tabindex="0">urlPattern</a></li>
+<li><a href="#endpoint" tabindex="0">endpoint</a></li>
+</ol>
+</li>
 <li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
 <ol class="toc-list">
 <li><a href="#%3Cinit%3E()" tabindex="0">SpringBinding()</a></li>
@@ -98,6 +106,33 @@ implements org.springframework.beans.factory.BeanNameAware</span></div>
 </section>
 <section class="summary">
 <ul class="summary-list">
+<!-- =========== FIELD SUMMARY =========== -->
+<li>
+<section class="field-summary" id="field-summary">
+<h2>Field Summary</h2>
+<div class="caption"><span>Fields</span></div>
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Field</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
+<div class="col-second even-row-color"><code><a href="#beanName" class="member-name-link">beanName</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The bean name.</div>
+</div>
+<div class="col-first odd-row-color"><code>private com.sun.xml.ws.api.server.WSEndpoint<wbr>&lt;?&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#endpoint" class="member-name-link">endpoint</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The endpoint.</div>
+</div>
+<div class="col-first even-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
+<div class="col-second even-row-color"><code><a href="#urlPattern" class="member-name-link">urlPattern</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The url pattern.</div>
+</div>
+</div>
+</section>
+</li>
 <!-- ======== CONSTRUCTOR SUMMARY ======== -->
 <li>
 <section class="constructor-summary" id="constructor-summary">
@@ -107,7 +142,9 @@ implements org.springframework.beans.factory.BeanNameAware</span></div>
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">SpringBinding</a>()</code></div>
-<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-last even-row-color">
+<div class="block">Instantiates a new spring binding.</div>
+</div>
 </div>
 </section>
 </li>
@@ -124,7 +161,9 @@ implements org.springframework.beans.factory.BeanNameAware</span></div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#create(com.sun.xml.ws.transport.http.servlet.ServletAdapterList)" class="member-name-link">create</a><wbr>(com.sun.xml.ws.transport.http.servlet.ServletAdapterList&nbsp;owner)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Creates the.</div>
+</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setBeanName(java.lang.String)" class="member-name-link">setBeanName</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
@@ -150,6 +189,41 @@ implements org.springframework.beans.factory.BeanNameAware</span></div>
 </section>
 <section class="details">
 <ul class="details-list">
+<!-- ============ FIELD DETAIL =========== -->
+<li>
+<section class="field-details" id="field-detail">
+<h2>Field Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="beanName">
+<h3>beanName</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">beanName</span></div>
+<div class="block">The bean name.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="urlPattern">
+<h3>urlPattern</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">urlPattern</span></div>
+<div class="block">The url pattern.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="endpoint">
+<h3>endpoint</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">com.sun.xml.ws.api.server.WSEndpoint&lt;?&gt;</span>&nbsp;<span class="element-name">endpoint</span></div>
+<div class="block">The endpoint.</div>
+</div>
+</section>
+</li>
+</ul>
+</section>
+</li>
 <!-- ========= CONSTRUCTOR DETAIL ======== -->
 <li>
 <section class="constructor-details" id="constructor-detail">
@@ -160,6 +234,7 @@ implements org.springframework.beans.factory.BeanNameAware</span></div>
 <h3>SpringBinding</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SpringBinding</span>()</div>
+<div class="block">Instantiates a new spring binding.</div>
 </div>
 </section>
 </li>
@@ -188,6 +263,11 @@ implements org.springframework.beans.factory.BeanNameAware</span></div>
 <h3>create</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">create</span><wbr><span class="parameters">(com.sun.xml.ws.transport.http.servlet.ServletAdapterList&nbsp;owner)</span></div>
+<div class="block">Creates the.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>owner</code> - the owner</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -197,6 +277,10 @@ implements org.springframework.beans.factory.BeanNameAware</span></div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setUrl</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;urlPattern)</span></div>
 <div class="block">URL pattern to which this service is bound.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>urlPattern</code> - the new url</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -206,6 +290,10 @@ implements org.springframework.beans.factory.BeanNameAware</span></div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setService</span><wbr><span class="parameters">(com.sun.xml.ws.api.server.WSEndpoint&lt;?&gt;&nbsp;endpoint)</span></div>
 <div class="block">The service to be bound to the specified URL.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>endpoint</code> - the new service</dd>
+</dl>
 </div>
 </section>
 </li>
