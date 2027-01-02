@@ -128,6 +128,9 @@ public class SDDocumentCollectorTest {
 
         assertEquals(Set.of(URI.create(root + "/service.wsdl").toURL()),
                 SDDocumentCollector.collectDocs("docs", loader).keySet());
+
+        URL missing = URI.create("jar:" + outer.toUri() + "!/lib/missing.jar!/docs").toURL();
+        assertTrue(SDDocumentCollector.collectDocs("docs", new FixedResourceClassLoader("docs", missing)).isEmpty());
     }
 
     /**

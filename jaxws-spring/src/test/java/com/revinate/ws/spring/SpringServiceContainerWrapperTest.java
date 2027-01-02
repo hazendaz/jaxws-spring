@@ -119,6 +119,7 @@ public class SpringServiceContainerWrapperTest {
 
         assertSame(servletContext, getSPI(wrapper, ServletContext.class));
         assertEqualsListWithValue((List<?>) getSPI(wrapper, List.class));
+        assertNotNull(getSPI(wrapper, com.sun.xml.ws.api.server.Module.class));
     }
 
     /**

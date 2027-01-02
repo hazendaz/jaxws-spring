@@ -13,6 +13,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import com.sun.xml.ws.transport.http.servlet.ServletAdapterList;
 import com.sun.xml.ws.transport.http.servlet.WSServletDelegate;
 
 import jakarta.servlet.ServletConfig;
@@ -181,6 +182,40 @@ public class WSSpringServletTest {
         assertEquals(1, delegate.headCalls);
 
         webContext.close();
+    }
+
+    /**
+     * Read field.
+     *
+     * @throws Exception
+     *             the exception
+     */
+    @Test
+    void initUsesConstructorContextAndCreatesEachDistinctBindingOnce() throws Exception {
+        ArrayList<ServletAdapterList> owners = new ArrayList<>();
+        SpringBinding binding = new SpringBinding() {
+            @Override
+            public void create(ServletAdapterList owner) {
+                owners.add(owner);
+            }
+        };
+        WebApplicationContext context = proxy(WebApplicationContext.class, (method, args) -> {
+            if ("getBeansOfType".equals(method) && args[0] == SpringBinding.class) {
+                return Map.of("echo", binding, "alias", binding);
+            }
+            return null;
+        });
+        WSSpringServlet servlet = new WSSpringServlet(context);
+        servlet.setApplicationContext(proxy(WebApplicationContext.class));
+        servlet.init(new SimpleServletConfig(servletContext(new HashMap<>())));
+        try {
+            assertSame(context, servlet.initWebApplicationContext());
+            assertEquals(1, owners.size());
+            assertNotNull(owners.get(0));
+        } finally {
+            servlet.destroy();
+        }
+        assertNull(readField(servlet, "delegate"));
     }
 
     /**

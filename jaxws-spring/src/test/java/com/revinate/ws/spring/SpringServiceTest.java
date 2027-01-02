@@ -24,6 +24,7 @@ import com.sun.xml.ws.server.ServerRtException;
 import jakarta.jws.WebMethod;
 import jakarta.jws.WebService;
 import jakarta.servlet.ServletContext;
+import jakarta.xml.ws.WebServiceException;
 import jakarta.xml.ws.WebServiceFeature;
 import jakarta.xml.ws.handler.MessageContext;
 import jakarta.xml.ws.handler.soap.SOAPHandler;
@@ -295,6 +296,56 @@ public class SpringServiceTest {
         } finally {
             endpoint.dispose();
         }
+    }
+
+    /**
+     * The Class AnnotatedEcho.
+     */
+    @WebService(wsdlLocation = "missing/echo.wsdl")
+    public static class AnnotatedEcho extends EchoWebService {
+
+        /**
+         * Instantiates a new annotated echo.
+         */
+        public AnnotatedEcho() {
+        }
+    }
+
+    /**
+     * Missing annotated wsdl fails during endpoint creation.
+     */
+    @Test
+    void missingAnnotatedWsdlFailsDuringEndpointCreation() {
+        SpringService service = new SpringService();
+        service.setBean(new AnnotatedEcho());
+
+        assertThrows(ServerRtException.class, service::getObject);
+    }
+
+    /**
+     * Explicit wsdl overrides annotation and uses servlet catalog lookup.
+     *
+     * @throws Exception
+     *             the exception
+     */
+    @Test
+    void explicitWsdlOverridesAnnotationAndUsesServletCatalogLookup() throws Exception {
+        SpringService service = new SpringService();
+        service.setBean(new AnnotatedEcho());
+        Path wsdl = Files.writeString(tempDir.resolve("invalid.wsdl"), "<invalid/>");
+        service.setPrimaryWsdl(wsdl.toUri().toURL());
+        List<String> lookups = new java.util.ArrayList<>();
+        service.setServletContext((ServletContext) Proxy.newProxyInstance(getClass().getClassLoader(),
+                new Class<?>[] { ServletContext.class }, (proxy, method, args) -> {
+                    if ("getResource".equals(method.getName())) {
+                        lookups.add((String) args[0]);
+                    }
+                    return null;
+                }));
+        service.afterPropertiesSet();
+
+        assertThrows(WebServiceException.class, service::getObject);
+        assertEquals(List.of("/WEB-INF/jax-ws-catalog.xml"), lookups);
     }
 
     /**
