@@ -105,6 +105,50 @@ public class SDDocumentCollectorTest {
     /**
      * Write jar entry.
      *
+     * @throws Exception
+     *             the exception
+     */
+    @Test
+    void collectDocsSearchesOnlyRequestedArchiveAndDirectory() throws Exception {
+        Path outer = tempDir.resolve("app.jar");
+        try (JarOutputStream app = new JarOutputStream(Files.newOutputStream(outer))) {
+            writeJarEntry(app, "lib/", "");
+            writeJarEntry(app, "docs/outer.wsdl", "outer");
+            app.putNextEntry(new JarEntry("lib/services.jar"));
+            try (JarOutputStream services = new JarOutputStream(app)) {
+                writeJarEntry(services, "docs/", "");
+                writeJarEntry(services, "docs/service.wsdl", "wsdl");
+                writeJarEntry(services, "docs/README", "text");
+                writeJarEntry(services, "other/schema.xsd", "xsd");
+            }
+        }
+
+        String root = "jar:" + outer.toUri() + "!/lib/services.jar!/docs";
+        ClassLoader loader = new FixedResourceClassLoader("docs", URI.create(root).toURL());
+
+        assertEquals(Set.of(URI.create(root + "/service.wsdl").toURL()),
+                SDDocumentCollector.collectDocs("docs", loader).keySet());
+    }
+
+    /**
+     * Collect docs ignores missing archives and non directories.
+     *
+     * @throws Exception
+     *             the exception
+     */
+    @Test
+    void collectDocsIgnoresMissingArchivesAndNonDirectories() throws Exception {
+        URL missing = URI.create("jar:" + tempDir.resolve("missing.jar").toUri() + "!/docs").toURL();
+        URL file = Files.createFile(tempDir.resolve("file")).toUri().toURL();
+        for (URL resource : Set.of(missing, file, URI.create("https://example.org/docs").toURL())) {
+            assertTrue(
+                    SDDocumentCollector.collectDocs("docs", new FixedResourceClassLoader("docs", resource)).isEmpty());
+        }
+    }
+
+    /**
+     * Write jar entry.
+     *
      * @param output
      *            the output
      * @param name

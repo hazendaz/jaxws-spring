@@ -10,6 +10,7 @@ package com.revinate.jaxwsspringsample;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.revinate.sample.datatype.Factorial;
 import com.revinate.sample.datatype.FactorialResponse;
@@ -18,6 +19,11 @@ import com.revinate.sample.datatype.FibonacciResponse;
 import com.revinate.sample.datatype.ObjectFactory;
 import com.revinate.sample.service.FactorialFault;
 import com.revinate.sample.service.SampleService;
+
+import jakarta.xml.ws.BindingProvider;
+import jakarta.xml.ws.WebServiceFeature;
+import jakarta.xml.ws.soap.MTOMFeature;
+import jakarta.xml.ws.soap.SOAPBinding;
 
 import java.net.URL;
 
@@ -111,6 +117,17 @@ public class GeneratedSampleClassesTest {
         URL wsdl = getClass().getClassLoader().getResource("sample/wsdl/SampleService.wsdl");
         assertNotNull(wsdl);
         QName qName = new QName("http://www.revinate.com/sample", "SampleService");
+
+        assertEquals(qName, new SampleService(wsdl).getServiceName());
+        WebServiceFeature[] features = new WebServiceFeature[0];
+        assertEquals(qName, new SampleService(features).getServiceName());
+        assertEquals(qName, new SampleService(wsdl, features).getServiceName());
+        SampleService configured = new SampleService(wsdl, qName, features);
+        MTOMFeature mtom = new MTOMFeature(true);
+        BindingProvider fibonacci = (BindingProvider) configured.getFibonacciPort(mtom);
+        BindingProvider factorial = (BindingProvider) configured.getFactorialPort(mtom);
+        assertTrue(((SOAPBinding) fibonacci.getBinding()).isMTOMEnabled());
+        assertTrue(((SOAPBinding) factorial.getBinding()).isMTOMEnabled());
 
         SampleService explicitService = new SampleService(wsdl, qName);
         assertNotNull(explicitService);

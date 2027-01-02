@@ -11,15 +11,19 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.sun.xml.ws.api.BindingID;
 import com.sun.xml.ws.api.WSBinding;
+import com.sun.xml.ws.api.server.InstanceResolver;
+import com.sun.xml.ws.api.server.SDDocumentSource;
 import com.sun.xml.ws.api.server.WSEndpoint;
 import com.sun.xml.ws.binding.BindingImpl;
 import com.sun.xml.ws.server.ServerRtException;
 
 import jakarta.jws.WebMethod;
 import jakarta.jws.WebService;
+import jakarta.servlet.ServletContext;
 import jakarta.xml.ws.WebServiceFeature;
 import jakarta.xml.ws.handler.MessageContext;
 import jakarta.xml.ws.handler.soap.SOAPHandler;
@@ -28,6 +32,9 @@ import jakarta.xml.ws.soap.AddressingFeature;
 import jakarta.xml.ws.soap.SOAPBinding;
 
 import java.lang.reflect.Field;
+import java.lang.reflect.Proxy;
+import java.net.MalformedURLException;
+import java.net.URL;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Collection;
@@ -159,6 +166,7 @@ public class SpringServiceTest {
     void objectCreatesEndpointOnceAndAppliesHandlers() throws Exception {
         SpringService service = new SpringService();
         service.setBean(new EchoWebService());
+        service.setFeatures(List.of());
         service.setHandlers(List.of(new NoOpHandler()));
 
         WSEndpoint<?> first = service.getObject();
@@ -201,6 +209,92 @@ public class SpringServiceTest {
         service.setFeatures(List.<WebServiceFeature> of(new AddressingFeature()));
 
         assertThrows(IllegalStateException.class, service::getObject);
+    }
+
+    /**
+     * Read field.
+     *
+     * @throws Exception
+     *             the exception
+     */
+    @Test
+    void endpointUsesConfiguredNamesBindingAndFeatures() throws Exception {
+        SpringService service = new SpringService();
+        QName name = new QName("urn:test", "Echo");
+        QName port = new QName("urn:test", "EchoPort");
+        service.setImpl(EchoWebService.class);
+        service.setInvoker(InstanceResolver.createSingleton(new EchoWebService()).createInvoker());
+        service.setServiceName(name);
+        service.setPortName(port);
+        service.setBindingID(SOAPBinding.SOAP12HTTP_BINDING);
+        service.setFeatures(List.of(new AddressingFeature()));
+        service.setResolver((publicId, systemId) -> null);
+        service.afterPropertiesSet();
+
+        WSEndpoint<?> endpoint = service.getObject();
+        try {
+            assertEquals(WSEndpoint.class, service.getObjectType());
+            assertTrue(service.isSingleton());
+            assertEquals(name, endpoint.getServiceName());
+            assertEquals(port, endpoint.getPortName());
+            assertEquals(SOAPBinding.SOAP12HTTP_BINDING, endpoint.getBinding().getBindingID());
+            assertTrue(endpoint.getBinding().isFeatureEnabled(AddressingFeature.class));
+        } finally {
+            endpoint.dispose();
+        }
+    }
+
+    /**
+     * Resolves servlet and classpath resources and preserves existing sources.
+     *
+     * @throws Exception
+     *             the exception
+     */
+    @Test
+    void resolvesServletAndClasspathResourcesAndPreservesExistingSources() throws Exception {
+        URL wsdl = tempDir.resolve("service.wsdl").toUri().toURL();
+        SDDocumentSource schema = SDDocumentSource.create(tempDir.resolve("schema.xsd").toUri().toURL());
+        String resource = SpringServiceTest.class.getName().replace('.', '/') + ".class";
+        SpringService service = new SpringService();
+        service.setImpl(EchoWebService.class);
+        service.setServletContext((ServletContext) Proxy.newProxyInstance(getClass().getClassLoader(),
+                new Class<?>[] { ServletContext.class }, (proxy, method, args) -> {
+                    if ("/WEB-INF/service.wsdl".equals(args[0])) {
+                        return wsdl;
+                    }
+                    throw new MalformedURLException("Expected an absolute servlet path");
+                }));
+        service.setPrimaryWsdl("/WEB-INF/service.wsdl");
+        service.setMetadata(List.of(resource, schema));
+
+        service.afterPropertiesSet();
+
+        assertEquals(wsdl, ((SDDocumentSource) readField(service, "primaryWsdl")).getSystemId());
+        List<?> metadata = (List<?>) readField(service, "metadata");
+        assertEquals(getClass().getClassLoader().getResource(resource),
+                ((SDDocumentSource) metadata.get(0)).getSystemId());
+        assertSame(schema, metadata.get(1));
+    }
+
+    /**
+     * Endpoint uses supplied binding without additional features.
+     *
+     * @throws Exception
+     *             the exception
+     */
+    @Test
+    void endpointUsesSuppliedBindingWithoutAdditionalFeatures() throws Exception {
+        SpringService service = new SpringService();
+        service.setBean(new EchoWebService());
+        WSBinding binding = BindingImpl.create(BindingID.SOAP11_HTTP);
+        service.setBinding(binding);
+
+        WSEndpoint<?> endpoint = service.getObject();
+        try {
+            assertSame(binding, endpoint.getBinding());
+        } finally {
+            endpoint.dispose();
+        }
     }
 
     /**
